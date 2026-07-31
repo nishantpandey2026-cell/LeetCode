@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 ## Greedy
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
@@ -54,5 +57,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
