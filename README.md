@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0143-reorder-list) |
+| [0202-happy-number](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0202-happy-number) |
 ## Linked List
 |  |
 | ------- |
@@ -79,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0844-backspace-string-compare) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/nishantpandey2026-cell/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
